@@ -1,0 +1,8 @@
+{
+  "builds": [
+    { "src": "story_agent.py", "use": "@vercel/python" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "story_agent.py" }
+  ]
+}

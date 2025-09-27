@@ -1,0 +1,36 @@
+# 忽略环境变量文件
+.env
+
+# Python 相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 测试相关
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+
+# 日志文件
+*.log
+
+# 操作系统相关
+.DS_Store
+Thumbs.db
+
+# IDE相关
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 打包相关
+*.egg
+*.egg-info/
+dist/
+build/
